@@ -1,0 +1,472 @@
+﻿/* ==========================================================
+   CERTIFICATES PAGE
+==========================================================*/
+
+.certificates-section {
+    position: relative;
+    padding: 150px 0 100px;
+    overflow: hidden;
+}
+
+.certificates-container {
+    width: 100%;
+    max-width: 1450px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* ==========================================================
+   PAGE HEADER
+==========================================================*/
+
+.section-header {
+    text-align: center;
+    margin-bottom: 90px;
+}
+
+.section-tag {
+    display: inline-block;
+    padding: 10px 22px;
+    margin-bottom: 24px;
+    border-radius: 50px;
+    background: rgba(37,99,235,.12);
+    border: 1px solid rgba(59,130,246,.25);
+    color: #60a5fa;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.section-header h1 {
+    color: #ffffff;
+    font-size: 64px;
+    font-weight: 800;
+    margin-bottom: 24px;
+}
+
+    .section-header h1 span {
+        background: linear-gradient( 135deg, #2563eb, #60a5fa );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+.section-header p {
+    max-width: 900px;
+    margin: auto;
+    color: #b8c2d4;
+    font-size: 20px;
+    line-height: 1.9;
+}
+
+/* ==========================================================
+   CERTIFICATES GRID
+==========================================================*/
+
+.certificates-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 32px;
+}
+/* ==========================================================
+   CERTIFICATE CARD
+==========================================================*/
+
+.certificate-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 28px;
+    background: rgba(18,26,44,.72);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,.08);
+    transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+}
+
+    .certificate-card:hover {
+        transform: translateY(-12px);
+        border-color: #3b82f6;
+        box-shadow: 0 25px 60px rgba(37,99,235,.30), 0 0 45px rgba(59,130,246,.18);
+    }
+
+    /* Световой блик */
+
+    .certificate-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -120%;
+        width: 60%;
+        height: 100%;
+        background: linear-gradient( 90deg, transparent, rgba(255,255,255,.35), transparent );
+        transform: skewX(-25deg);
+        transition: .8s;
+    }
+
+    .certificate-card:hover::before {
+        left: 170%;
+    }
+
+/* ==========================================================
+   CERTIFICATE IMAGE
+==========================================================*/
+
+.certificate-preview {
+    position: relative;
+    overflow: hidden;
+    height: 240px;
+    background: #0f172a;
+}
+
+    .certificate-preview img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: .45s;
+    }
+
+.certificate-card:hover .certificate-preview img {
+    transform: scale(1.06);
+}
+
+/* ==========================================================
+   PLACEHOLDER
+==========================================================*/
+
+.certificate-placeholder {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient( 135deg, #1e3a8a, #2563eb );
+    color: #ffffff;
+}
+
+.placeholder-icon {
+    font-size: 64px;
+    margin-bottom: 18px;
+}
+
+.certificate-placeholder span {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* ==========================================================
+   CONTENT
+==========================================================*/
+
+.certificate-content {
+    padding: 30px;
+}
+
+.certificate-type {
+    display: inline-block;
+    margin-bottom: 18px;
+    padding: 8px 16px;
+    border-radius: 30px;
+    background: rgba(37,99,235,.15);
+    border: 1px solid rgba(59,130,246,.25);
+    color: #60a5fa;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.certificate-content h3 {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.certificate-content p {
+    color: #b8c2d4;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.certificate-info {
+    margin-bottom: 28px;
+    color: #94a3b8;
+    font-size: 15px;
+}
+
+    .certificate-info strong {
+        color: #ffffff;
+    }
+
+/* ==========================================================
+   BUTTONS
+==========================================================*/
+
+.certificate-buttons {
+    display: flex;
+    gap: 14px;
+}
+
+.certificate-btn {
+    flex: 1;
+    padding: 14px 18px;
+    border-radius: 14px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 700;
+    transition: .35s;
+}
+
+.view-btn {
+    color: #ffffff;
+    background: linear-gradient( 135deg, #2563eb, #3b82f6 );
+}
+
+    .view-btn:hover {
+        color: #ffffff;
+        transform: translateY(-3px);
+        box-shadow: 0 18px 35px rgba(37,99,235,.35);
+    }
+
+.download-btn {
+    color: #ffffff;
+    border: 1px solid rgba(255,255,255,.15);
+    background: rgba(255,255,255,.06);
+}
+
+    .download-btn:hover {
+        color: #ffffff;
+        background: rgba(255,255,255,.12);
+        border-color: #60a5fa;
+        transform: translateY(-3px);
+    }
+
+/* ==========================================================
+   APPEAR ANIMATION
+==========================================================*/
+
+.certificate-card {
+    animation: fadeUp .8s ease both;
+}
+
+    .certificate-card:nth-child(1) {
+        animation-delay: .05s;
+    }
+
+    .certificate-card:nth-child(2) {
+        animation-delay: .10s;
+    }
+
+    .certificate-card:nth-child(3) {
+        animation-delay: .15s;
+    }
+
+    .certificate-card:nth-child(4) {
+        animation-delay: .20s;
+    }
+
+    .certificate-card:nth-child(5) {
+        animation-delay: .25s;
+    }
+
+    .certificate-card:nth-child(6) {
+        animation-delay: .30s;
+    }
+/* ==========================================================
+   CONTINUOUS PROFESSIONAL DEVELOPMENT BANNER
+==========================================================*/
+
+.certificate-banner {
+    position: relative;
+    overflow: hidden;
+    margin-top: 100px;
+    border-radius: 36px;
+    background: linear-gradient( 135deg, #1d4ed8, #2563eb, #3b82f6 );
+    box-shadow: 0 35px 75px rgba(37,99,235,.35);
+}
+
+    .certificate-banner::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(circle at top right, rgba(255,255,255,.18), transparent 45%);
+    }
+
+.certificate-banner-content {
+    position: relative;
+    z-index: 2;
+    padding: 75px;
+}
+
+.certificate-banner-tag {
+    display: inline-block;
+    padding: 10px 22px;
+    margin-bottom: 24px;
+    border-radius: 40px;
+    background: rgba(255,255,255,.18);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.certificate-banner-content h2 {
+    color: #ffffff;
+    font-size: 56px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 28px;
+}
+
+    .certificate-banner-content h2 span {
+        color: #dbeafe;
+    }
+
+.certificate-banner-content p {
+    max-width: 900px;
+    color: #eef5ff;
+    font-size: 20px;
+    line-height: 1.9;
+    margin-bottom: 42px;
+}
+
+/* ==========================================================
+   BUTTONS
+==========================================================*/
+
+.certificate-banner-buttons {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.certificate-main-btn {
+    padding: 18px 34px;
+    border-radius: 16px;
+    background: #ffffff;
+    color: #2563eb;
+    font-size: 17px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: .35s;
+}
+
+    .certificate-main-btn:hover {
+        color: #1d4ed8;
+        transform: translateY(-4px);
+        box-shadow: 0 18px 35px rgba(255,255,255,.30);
+    }
+
+.certificate-second-btn {
+    padding: 18px 34px;
+    border-radius: 16px;
+    border: 2px solid rgba(255,255,255,.35);
+    background: rgba(255,255,255,.08);
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 700;
+    text-decoration: none;
+    backdrop-filter: blur(10px);
+    transition: .35s;
+}
+
+    .certificate-second-btn:hover {
+        background: rgba(255,255,255,.18);
+        color: #ffffff;
+        transform: translateY(-4px);
+    }
+
+/* ==========================================================
+   RESPONSIVE
+==========================================================*/
+
+@media(max-width:1200px) {
+
+    .certificates-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:992px) {
+
+    .certificate-banner-content {
+        padding: 55px 40px;
+    }
+}
+
+@media(max-width:768px) {
+
+    .certificates-container {
+        padding: 0 24px;
+    }
+
+    .certificates-section {
+        padding: 120px 0 80px;
+    }
+
+    .section-header h1 {
+        font-size: 44px;
+    }
+
+    .section-header p {
+        font-size: 17px;
+    }
+
+    .certificates-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .certificate-banner-content {
+        padding: 45px 30px;
+    }
+
+        .certificate-banner-content h2 {
+            font-size: 38px;
+        }
+
+        .certificate-banner-content p {
+            font-size: 17px;
+        }
+
+    .certificate-banner-buttons {
+        flex-direction: column;
+    }
+
+    .certificate-main-btn,
+    .certificate-second-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media(max-width:576px) {
+
+    .certificates-container {
+        padding: 0 18px;
+    }
+
+    .certificate-content {
+        padding: 24px;
+    }
+
+    .certificate-preview {
+        height: 210px;
+    }
+
+    .certificate-content h3 {
+        font-size: 21px;
+    }
+}
+
+/* ==========================================================
+   FINAL ANIMATIONS
+==========================================================*/
+
+.certificate-banner {
+    animation: fadeUp 1s ease .4s both;
+}
+
+.certificate-banner-buttons a {
+    transition: transform .35s ease, box-shadow .35s ease, background .35s ease;
+}

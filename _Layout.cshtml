@@ -1,0 +1,108 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>@ViewData["Title"] - Ernest Abdullaev</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    @await RenderSectionAsync("Styles", required: false)
+</head>
+
+<body>
+    <!-- Анимированный фон -->
+    <canvas id="backgroundCanvas"></canvas>
+
+    <!-- Шапка -->
+    <header class="header">
+
+        <div class="container header-container">
+
+            <a asp-page="/Index" class="logo">
+
+                <div class="logo-circle">
+                    EA
+                </div>
+
+                <div class="logo-text">
+
+                    <span class="name">
+                        Ernest Abdullaev
+                    </span>
+
+                    <span class="position">
+                        Automation & Control Systems Engineer
+                    </span>
+
+                </div>
+
+            </a>
+
+            <nav>
+
+                <ul class="menu">
+
+                    <li><a asp-page="/Index">Home</a></li>
+
+                    <li><a asp-page="/About">About me</a></li>
+
+                    <li><a asp-page="/Education">Education</a></li>
+
+                    <li><a asp-page="/Experience">Experience</a></li>
+
+                    <li><a asp-page="/Projects">Projects</a></li>
+
+                    <li><a asp-page="/Skills">Skills</a></li>
+
+                    <li><a asp-page="/Certificates">Certificates</a></li>
+
+                    <li><a asp-page="/Contacts">Contacts</a></li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- Основное содержимое -->
+    <main>
+
+        @RenderBody()
+
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+
+        <div class="container footer-container">
+
+            <div>
+
+                © 2026 Ernest Abdullaev
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="~/js/background.js"></script>
+
+    <script src="~/js/site.js"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+
+</html>

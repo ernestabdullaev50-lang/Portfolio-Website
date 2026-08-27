@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="wwwroot\images\resume\**" />
+    <Content Remove="wwwroot\images\resume\**" />
+    <EmbeddedResource Remove="wwwroot\images\resume\**" />
+    <None Remove="wwwroot\images\resume\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="wwwroot\images\profile\" />
+    <Folder Include="wwwroot\images\projects\" />
+    <Folder Include="wwwroot\images\certificates\" />
+    <Folder Include="wwwroot\images\icons\" />
+  </ItemGroup>
+
+</Project>

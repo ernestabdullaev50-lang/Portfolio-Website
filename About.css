@@ -1,0 +1,510 @@
+﻿/* ==========================================================
+   ABOUT PAGE
+   Ernest Abdullaev Portfolio
+==========================================================*/
+
+.about-section {
+    position: relative;
+    padding-top: 140px;
+    padding-bottom: 120px;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+    /* ==========================================================
+   BACKGROUND
+==========================================================*/
+
+    .about-section::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(circle at top right, rgba(37,99,235,.14), transparent 40%), radial-gradient(circle at bottom left, rgba(79,70,229,.12), transparent 40%);
+        z-index: -2;
+    }
+
+    .about-section::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+        background-size: 45px 45px;
+        z-index: -1;
+        opacity: .35;
+    }
+
+/* ==========================================================
+   CONTAINER
+==========================================================*/
+
+.about-container {
+    width: 100%;
+    max-width: 1320px;
+    margin: auto;
+    padding: 0 35px;
+}
+
+/* ==========================================================
+   HEADER
+==========================================================*/
+
+.section-header {
+    max-width: 900px;
+    margin: 0 auto 70px;
+    text-align: center;
+}
+
+.section-tag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 26px;
+    margin-bottom: 26px;
+    border-radius: 999px;
+    background: rgba(37,99,235,.12);
+    border: 1px solid rgba(59,130,246,.35);
+    color: #60a5fa;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.section-header h1 {
+    font-size: 64px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 22px;
+    line-height: 1.1;
+}
+
+    .section-header h1 span {
+        color: #3b82f6;
+    }
+
+.section-header p {
+    max-width: 760px;
+    margin: auto;
+    color: #a8b2c7;
+    font-size: 20px;
+    line-height: 1.9;
+}
+/* ==========================================================
+   ABOUT GRID
+==========================================================*/
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 32px;
+    margin-bottom: 70px;
+}
+
+/* ==========================================================
+   GLASS CARD
+==========================================================*/
+
+.about-card {
+    position: relative;
+    padding: 38px;
+    border-radius: 28px;
+    background: rgba(20,28,48,.72);
+    border: 1px solid rgba(255,255,255,.08);
+    backdrop-filter: blur(18px);
+    overflow: hidden;
+    transition: transform .4s ease, box-shadow .4s ease, border-color .4s ease;
+}
+
+    .about-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -130%;
+        width: 60%;
+        height: 100%;
+        background: linear-gradient( 90deg, transparent, rgba(255,255,255,.18), transparent );
+        transform: skewX(-25deg);
+        transition: .8s;
+    }
+
+    .about-card:hover::before {
+        left: 170%;
+    }
+
+    .about-card:hover {
+        transform: translateY(-8px);
+        border-color: rgba(59,130,246,.45);
+        box-shadow: 0 25px 55px rgba(37,99,235,.18), 0 0 35px rgba(59,130,246,.12);
+    }
+
+/* ==========================================================
+   MAIN CARD
+==========================================================*/
+
+.about-main {
+    min-height: 420px;
+}
+
+.about-card h2 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 24px;
+    position: relative;
+}
+
+    .about-card h2::after {
+        content: "";
+        display: block;
+        width: 70px;
+        height: 4px;
+        margin-top: 14px;
+        border-radius: 20px;
+        background: linear-gradient( 90deg, #2563eb, #4f46e5 );
+    }
+
+.about-card p {
+    color: #b8c2d4;
+    font-size: 18px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+    .about-card p:last-child {
+        margin-bottom: 0;
+    }
+
+/* ==========================================================
+   CAREER OBJECTIVE
+==========================================================*/
+
+.about-grid .about-card:last-child {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+    .about-grid .about-card:last-child p {
+        font-size: 19px;
+        line-height: 2;
+    }
+
+/* ==========================================================
+   ENTRANCE ANIMATION
+==========================================================*/
+
+.about-card {
+    animation: aboutFade .8s ease forwards;
+    opacity: 0;
+}
+
+.about-grid .about-card:nth-child(1) {
+    animation-delay: .15s;
+}
+
+.about-grid .about-card:nth-child(2) {
+    animation-delay: .3s;
+}
+
+@keyframes aboutFade {
+
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* ==========================================================
+   MY SPECIALIZATION
+==========================================================*/
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 28px;
+    margin-bottom: 70px;
+}
+
+.info-card {
+    position: relative;
+    overflow: hidden;
+    padding: 34px;
+    border-radius: 24px;
+    background: rgba(18,26,44,.72);
+    border: 1px solid rgba(255,255,255,.08);
+    backdrop-filter: blur(18px);
+    transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease, background .35s ease;
+}
+
+    .info-card:hover {
+        transform: translateY(-8px) scale(1.02);
+        border-color: #3b82f6;
+        background: rgba(25,36,62,.88);
+        box-shadow: 0 25px 55px rgba(37,99,235,.22), 0 0 30px rgba(37,99,235,.18);
+    }
+
+    .info-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -140%;
+        width: 65%;
+        height: 100%;
+        background: linear-gradient( 90deg, transparent, rgba(255,255,255,.18), transparent );
+        transform: skewX(-25deg);
+        transition: .8s;
+    }
+
+    .info-card:hover::before {
+        left: 170%;
+    }
+
+/* ==========================================================
+   ICON
+==========================================================*/
+
+.info-icon {
+    width: 72px;
+    height: 72px;
+    margin-bottom: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    font-size: 34px;
+    background: linear-gradient( 135deg, #2563eb, #4f46e5 );
+    color: #ffffff;
+    box-shadow: 0 12px 30px rgba(37,99,235,.35);
+    transition: .35s;
+}
+
+.info-card:hover .info-icon {
+    transform: rotate(-6deg) scale(1.08);
+}
+
+.info-card h3 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+.info-card p {
+    color: #b7c3d6;
+    font-size: 17px;
+    line-height: 1.85;
+}
+
+/* ==========================================================
+   CORE COMPETENCIES
+==========================================================*/
+
+.competencies {
+    margin-bottom: 70px;
+}
+
+.competency-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 34px;
+}
+
+    .competency-list span {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 14px 24px;
+        border-radius: 999px;
+        background: rgba(37,99,235,.10);
+        border: 1px solid rgba(59,130,246,.28);
+        color: #dbeafe;
+        font-size: 16px;
+        font-weight: 600;
+        transition: transform .35s, background .35s, border-color .35s, box-shadow .35s;
+        cursor: pointer;
+    }
+
+        .competency-list span:hover {
+            transform: translateY(-5px) scale(1.05);
+            background: #2563eb;
+            border-color: #2563eb;
+            color: #ffffff;
+            box-shadow: 0 15px 35px rgba(37,99,235,.35);
+        }
+/* ==========================================================
+   PROFESSIONAL QUALITIES
+==========================================================*/
+
+.qualities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-bottom: 70px;
+}
+
+.quality-card {
+    position: relative;
+    overflow: hidden;
+    padding: 32px;
+    border-radius: 24px;
+    background: rgba(18,26,44,.72);
+    border: 1px solid rgba(255,255,255,.08);
+    backdrop-filter: blur(18px);
+    transition: all .35s ease;
+}
+
+    .quality-card:hover {
+        transform: translateY(-8px);
+        border-color: #3b82f6;
+        box-shadow: 0 25px 55px rgba(37,99,235,.22), 0 0 35px rgba(37,99,235,.18);
+    }
+
+    .quality-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -130%;
+        width: 60%;
+        height: 100%;
+        background: linear-gradient( 90deg, transparent, rgba(255,255,255,.18), transparent );
+        transform: skewX(-25deg);
+        transition: .8s;
+    }
+
+    .quality-card:hover::before {
+        left: 170%;
+    }
+
+    .quality-card h3 {
+        color: #ffffff;
+        font-size: 24px;
+        margin-bottom: 18px;
+        font-weight: 700;
+    }
+
+    .quality-card p {
+        color: #b8c2d4;
+        line-height: 1.8;
+        font-size: 17px;
+    }
+
+/* ==========================================================
+   GLOBAL ANIMATIONS
+==========================================================*/
+
+.about-card,
+.info-card,
+.quality-card {
+    opacity: 0;
+    animation: fadeUp .8s ease forwards;
+}
+
+    .about-card:nth-child(1) {
+        animation-delay: .10s;
+    }
+
+    .about-card:nth-child(2) {
+        animation-delay: .20s;
+    }
+
+    .info-card:nth-child(1) {
+        animation-delay: .30s;
+    }
+
+    .info-card:nth-child(2) {
+        animation-delay: .40s;
+    }
+
+    .info-card:nth-child(3) {
+        animation-delay: .50s;
+    }
+
+    .info-card:nth-child(4) {
+        animation-delay: .60s;
+    }
+
+    .quality-card:nth-child(1) {
+        animation-delay: .70s;
+    }
+
+    .quality-card:nth-child(2) {
+        animation-delay: .80s;
+    }
+
+    .quality-card:nth-child(3) {
+        animation-delay: .90s;
+    }
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(45px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================================================
+   RESPONSIVE
+==========================================================*/
+
+@media (max-width:1200px) {
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .info-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .qualities-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media (max-width:768px) {
+
+    .about-section {
+        padding-top: 120px;
+        padding-bottom: 80px;
+    }
+
+    .section-header h1 {
+        font-size: 44px;
+    }
+
+    .section-header p {
+        font-size: 17px;
+    }
+
+    .about-card {
+        padding: 26px;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .qualities-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .competency-list {
+        justify-content: center;
+    }
+
+        .competency-list span {
+            width: 100%;
+            justify-content: center;
+        }
+}

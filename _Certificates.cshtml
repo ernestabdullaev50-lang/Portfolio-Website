@@ -1,0 +1,476 @@
+﻿@page
+@model Portfolio.Pages.CertificatesModel
+
+@{
+    ViewData["Title"] = "Certificates";
+}
+
+@section Styles {
+    <link rel="stylesheet"
+          href="~/css/Certificates.css"
+          asp-append-version="true" />
+}
+
+<section class="certificates-section">
+
+    <div class="certificates-container">
+
+        <!-- ========================================= -->
+        <!-- PAGE HEADER -->
+        <!-- ========================================= -->
+
+        <div class="section-header">
+
+            <span class="section-tag">
+
+                PROFESSIONAL CERTIFICATIONS
+
+            </span>
+
+            <h1>
+
+                My
+                <span>Certificates</span>
+
+            </h1>
+
+            <p>
+
+                This section presents my professional certificates,
+                engineering training and completed educational programs.
+                Each certificate reflects my commitment to continuous
+                professional development in industrial automation,
+                PLC programming, SCADA systems and software engineering.
+
+            </p>
+
+        </div>
+
+        <!-- ========================================= -->
+        <!-- CERTIFICATES GRID -->
+        <!-- ========================================= -->
+
+        <div class="certificates-grid">
+
+            <!-- Certificate 1 -->
+
+            <div class="certificate-card">
+
+                <div class="certificate-preview">
+
+                    <img src="~/images/certificates/certificate1.jpg"
+                         asp-append-version="true"
+                         alt="Certificate">
+
+                </div>
+
+                <div class="certificate-content">
+
+                    <span class="certificate-type">
+
+                        PROFESSIONAL
+
+                    </span>
+
+                    <h3>
+
+                        Siemens PLC Programming
+
+                    </h3>
+
+                    <p>
+
+                        Industrial Automation &
+                        Siemens TIA Portal
+
+                    </p>
+
+                    <div class="certificate-info">
+
+                        <span>
+
+                            <strong>Issued:</strong>
+
+                            2026
+
+                        </span>
+
+                    </div>
+
+                    <div class="certificate-buttons">
+
+                        <a href="~/certificates/certificate1.pdf"
+                           class="certificate-btn view-btn"
+                           target="_blank">
+
+                            View
+
+                        </a>
+
+                        <a href="~/certificates/certificate1.pdf"
+                           class="certificate-btn download-btn"
+                           download>
+
+                            Download
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Certificate 2 -->
+
+            <div class="certificate-card">
+
+                <div class="certificate-preview">
+
+                    <img src="~/images/certificates/certificate2.jpg"
+                         asp-append-version="true"
+                         alt="Certificate">
+
+                </div>
+
+                <div class="certificate-content">
+
+                    <span class="certificate-type">
+
+                        PROFESSIONAL
+
+                    </span>
+
+                    <h3>
+
+                        SCADA Systems
+
+                    </h3>
+
+                    <p>
+
+                        WinCC & SCADA Movicon
+
+                    </p>
+
+                    <div class="certificate-info">
+
+                        <span>
+
+                            <strong>Issued:</strong>
+
+                            2026
+
+                        </span>
+
+                    </div>
+
+                    <div class="certificate-buttons">
+
+                        <a href="~/certificates/certificate2.pdf"
+                           class="certificate-btn view-btn"
+                           target="_blank">
+
+                            View
+
+                        </a>
+
+                        <a href="~/certificates/certificate2.pdf"
+                           class="certificate-btn download-btn"
+                           download>
+
+                            Download
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Certificate 3 -->
+
+            <div class="certificate-card">
+
+                <div class="certificate-preview">
+
+                    <img src="~/images/certificates/certificate3.jpg"
+                         asp-append-version="true"
+                         alt="Certificate">
+
+                </div>
+
+                <div class="certificate-content">
+
+                    <span class="certificate-type">
+
+                        PROFESSIONAL
+
+                    </span>
+
+                    <h3>
+
+                        C# & ASP.NET Core
+
+                    </h3>
+
+                    <p>
+
+                        Software Development
+
+                    </p>
+
+                    <div class="certificate-info">
+
+                        <span>
+
+                            <strong>Issued:</strong>
+
+                            2026
+
+                        </span>
+
+                    </div>
+
+                    <div class="certificate-buttons">
+
+                        <a href="~/certificates/certificate3.pdf"
+                           class="certificate-btn view-btn"
+                           target="_blank">
+
+                            View
+
+                        </a>
+
+                        <a href="~/certificates/certificate3.pdf"
+                           class="certificate-btn download-btn"
+                           download>
+
+                            Download
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+            <!-- ========================================= -->
+            <!-- Certificate 4 -->
+            <!-- ========================================= -->
+
+            <div class="certificate-card">
+
+                <div class="certificate-preview certificate-placeholder">
+
+                    <div class="placeholder-icon">📜</div>
+
+                    <span>COMING SOON</span>
+
+                </div>
+
+                <div class="certificate-content">
+
+                    <span class="certificate-type">
+
+                        FUTURE CERTIFICATE
+
+                    </span>
+
+                    <h3>
+
+                        Advanced PLC Engineering
+
+                    </h3>
+
+                    <p>
+
+                        Future professional certification in
+                        industrial PLC programming and automation.
+
+                    </p>
+
+                    <div class="certificate-info">
+
+                        <span>
+
+                            <strong>Status:</strong>
+
+                            In Progress
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ========================================= -->
+            <!-- Certificate 5 -->
+            <!-- ========================================= -->
+
+            <div class="certificate-card">
+
+                <div class="certificate-preview certificate-placeholder">
+
+                    <div class="placeholder-icon">🎓</div>
+
+                    <span>COMING SOON</span>
+
+                </div>
+
+                <div class="certificate-content">
+
+                    <span class="certificate-type">
+
+                        FUTURE CERTIFICATE
+
+                    </span>
+
+                    <h3>
+
+                        Industrial SCADA Systems
+
+                    </h3>
+
+                    <p>
+
+                        Advanced SCADA engineering,
+                        monitoring and industrial visualization.
+
+                    </p>
+
+                    <div class="certificate-info">
+
+                        <span>
+
+                            <strong>Status:</strong>
+
+                            Planned
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ========================================= -->
+            <!-- Certificate 6 -->
+            <!-- ========================================= -->
+
+            <div class="certificate-card">
+
+                <div class="certificate-preview certificate-placeholder">
+
+                    <div class="placeholder-icon">⚙️</div>
+
+                    <span>COMING SOON</span>
+
+                </div>
+
+                <div class="certificate-content">
+
+                    <span class="certificate-type">
+
+                        FUTURE CERTIFICATE
+
+                    </span>
+
+                    <h3>
+
+                        Process Automation
+
+                    </h3>
+
+                    <p>
+
+                        Industrial process optimization,
+                        instrumentation and control systems.
+
+                    </p>
+
+                    <div class="certificate-info">
+
+                        <span>
+
+                            <strong>Status:</strong>
+
+                            Planned
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+        <!-- ========================================= -->
+        <!-- CONTINUOUS PROFESSIONAL DEVELOPMENT -->
+        <!-- ========================================= -->
+
+        <div class="certificate-banner">
+
+            <div class="certificate-banner-content">
+
+                <span class="certificate-banner-tag">
+
+                    CONTINUOUS PROFESSIONAL DEVELOPMENT
+
+                </span>
+
+                <h2>
+
+                    Learning Never
+                    <span>Stops</span>
+
+                </h2>
+
+                <p>
+
+                    I believe that continuous learning is an essential part
+                    of becoming a highly qualified Automation & Control Systems
+                    Engineer. Every completed certification strengthens my
+                    technical expertise, expands my engineering knowledge and
+                    prepares me for increasingly complex industrial automation
+                    projects.
+
+                    <br /><br />
+
+                    My professional goal is to continuously improve my skills
+                    in PLC programming, SCADA systems, Industrial Automation,
+                    Process Control, Software Development and Digital
+                    Transformation technologies.
+
+                </p>
+
+                <div class="certificate-banner-buttons">
+
+                    <a asp-page="/Contacts"
+                       class="certificate-main-btn">
+
+                        Contact Me
+
+                    </a>
+
+                    <a asp-page="/Skills"
+                       class="certificate-second-btn">
+
+                        View My Skills
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>

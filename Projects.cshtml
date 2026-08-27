@@ -1,0 +1,734 @@
+﻿@page
+@model Portfolio.Pages.ProjectsModel
+
+@{
+    ViewData["Title"] = "Projects";
+}
+
+@section Styles
+{
+    <link rel="stylesheet"
+          href="~/css/Projects.css"
+          asp-append-version="true" />
+}
+
+<section class="projects-section">
+
+    <div class="projects-container">
+
+        <!-- ========================================= -->
+        <!-- PAGE HEADER -->
+        <!-- ========================================= -->
+
+        <div class="section-header">
+
+            <span class="section-tag">
+
+                ENGINEERING PORTFOLIO
+
+            </span>
+
+            <h1>
+
+                My
+                <span>Projects</span>
+
+            </h1>
+
+            <p>
+
+                This section presents engineering projects related to
+                industrial automation, PLC programming, SCADA systems,
+                process visualization, software development and industrial
+                control systems. Each project will include technical
+                documentation, engineering reports, images and video
+                demonstrations.
+
+            </p>
+
+        </div>
+
+        <!-- ========================================= -->
+        <!-- PROJECT STATISTICS -->
+        <!-- ========================================= -->
+
+        <div class="projects-statistics">
+
+            <div class="stat-card">
+
+                <h2>
+
+                    0
+
+                </h2>
+
+                <span>
+
+                    Completed Projects
+
+                </span>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h2>
+
+                    8+
+
+                </h2>
+
+                <span>
+
+                    Engineering Technologies
+
+                </span>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h2>
+
+                    Oil & Gas
+
+                </h2>
+
+                <span>
+
+                    Main Industry
+
+                </span>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h2>
+
+                    PDF • Images • Video
+
+                </h2>
+
+                <span>
+
+                    Project Documentation
+
+                </span>
+
+            </div>
+
+        </div>
+
+        <!-- ========================================= -->
+        <!-- FILTERS -->
+        <!-- ========================================= -->
+
+        <div class="projects-filter">
+
+            <button class="filter-btn active">
+
+                All Projects
+
+            </button>
+
+            <button class="filter-btn">
+
+                PLC
+
+            </button>
+
+            <button class="filter-btn">
+
+                SCADA
+
+            </button>
+
+            <button class="filter-btn">
+
+                HMI
+
+            </button>
+
+            <button class="filter-btn">
+
+                Web Development
+
+            </button>
+
+            <button class="filter-btn">
+
+                Oil & Gas
+
+            </button>
+
+        </div>
+
+        <!-- ========================================= -->
+        <!-- PROJECT GRID -->
+        <!-- ========================================= -->
+
+        <div class="projects-grid">
+            <!-- ========================================= -->
+            <!-- PROJECT 1 -->
+            <!-- ========================================= -->
+
+            <div class="project-card">
+
+                <div class="project-preview">
+
+                    <img src="~/images/projects/project1.jpg"
+                         asp-append-version="true"
+                         alt="Project Preview">
+
+                    <div class="project-overlay">
+
+                        <span class="play-icon">
+
+                            ▶
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">
+
+                        INDUSTRIAL AUTOMATION
+
+                    </span>
+
+                    <h3>
+
+                        Gas Compressor Station Automation
+
+                    </h3>
+
+                    <p>
+
+                        PLC programming, SCADA visualization and commissioning
+                        of an industrial gas compressor station.
+                        Technical reports, screenshots and videos will
+                        be available here.
+
+                    </p>
+
+                    <div class="project-technologies">
+
+                        <span>PLC</span>
+
+                        <span>TIA Portal</span>
+
+                        <span>SCADA</span>
+
+                        <span>WinCC</span>
+
+                    </div>
+
+                    <div class="project-details">
+
+                        <div>
+
+                            <strong>Industry</strong>
+
+                            <span>Oil & Gas</span>
+
+                        </div>
+
+                        <div>
+
+                            <strong>Role</strong>
+
+                            <span>Automation Engineer</span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="project-buttons">
+
+                        <a href="#" class="project-btn">
+
+                            View Images
+
+                        </a>
+
+                        <a href="#" class="project-btn">
+
+                            Watch Video
+
+                        </a>
+
+                        <a href="#" class="project-btn">
+
+                            Download PDF
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ========================================= -->
+            <!-- PROJECT 2 -->
+            <!-- ========================================= -->
+
+            <div class="project-card">
+
+                <div class="project-preview">
+
+                    <img src="~/images/projects/project2.jpg"
+                         asp-append-version="true"
+                         alt="Project Preview">
+
+                    <div class="project-overlay">
+
+                        <span class="play-icon">
+
+                            ▶
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">
+
+                        SCADA DEVELOPMENT
+
+                    </span>
+
+                    <h3>
+
+                        SCADA Visualization System
+
+                    </h3>
+
+                    <p>
+
+                        Engineering project including process visualization,
+                        monitoring screens, alarms, trends and industrial
+                        operator interface development.
+
+                    </p>
+
+                    <div class="project-technologies">
+
+                        <span>Movicon</span>
+
+                        <span>SCADA</span>
+
+                        <span>Data Logger</span>
+
+                        <span>PID</span>
+
+                    </div>
+
+                    <div class="project-details">
+
+                        <div>
+
+                            <strong>Industry</strong>
+
+                            <span>Industrial Process</span>
+
+                        </div>
+
+                        <div>
+
+                            <strong>Role</strong>
+
+                            <span>SCADA Engineer</span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="project-buttons">
+
+                        <a href="#" class="project-btn">
+
+                            View Images
+
+                        </a>
+
+                        <a href="#" class="project-btn">
+
+                            Watch Video
+
+                        </a>
+
+                        <a href="#" class="project-btn">
+
+                            Download PDF
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ========================================= -->
+            <!-- PROJECT 3 -->
+            <!-- ========================================= -->
+
+            <div class="project-card">
+
+                <div class="project-preview">
+
+                    <img src="~/images/projects/project3.jpg"
+                         asp-append-version="true"
+                         alt="Project Preview">
+
+                    <div class="project-overlay">
+
+                        <span class="play-icon">
+
+                            ▶
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">
+
+                        SOFTWARE DEVELOPMENT
+
+                    </span>
+
+                    <h3>
+
+                        Engineering Portfolio Website
+
+                    </h3>
+
+                    <p>
+
+                        Personal engineering portfolio developed using
+                        ASP.NET Core Razor Pages with responsive interface,
+                        modern UI and interactive design.
+
+                    </p>
+
+                    <div class="project-technologies">
+
+                        <span>C#</span>
+
+                        <span>ASP.NET</span>
+
+                        <span>HTML</span>
+
+                        <span>CSS</span>
+
+                    </div>
+
+                    <div class="project-details">
+
+                        <div>
+
+                            <strong>Industry</strong>
+
+                            <span>Software</span>
+
+                        </div>
+
+                        <div>
+
+                            <strong>Role</strong>
+
+                            <span>Full Stack Developer</span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="project-buttons">
+
+                        <a href="#" class="project-btn">
+
+                            View Images
+
+                        </a>
+
+                        <a href="#" class="project-btn">
+
+                            Watch Video
+
+                        </a>
+
+                        <a href="#" class="project-btn">
+
+                            Download PDF
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+            <!-- ========================================= -->
+            <!-- PROJECT 4 -->
+            <!-- ========================================= -->
+
+            <div class="project-card coming-soon-card">
+
+                <div class="project-preview project-placeholder">
+
+                    <div class="placeholder-content">
+
+                        <div class="placeholder-icon">
+
+                            ⚙️
+
+                        </div>
+
+                        <h3>
+
+                            COMING SOON
+
+                        </h3>
+
+                    </div>
+
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">
+
+                        FUTURE PROJECT
+
+                    </span>
+
+                    <h3>
+
+                        Industrial Automation Project
+
+                    </h3>
+
+                    <p>
+
+                        A new industrial automation project is currently under
+                        development. Technical documentation, engineering reports,
+                        images and demonstration videos will be published here.
+
+                    </p>
+
+                    <div class="project-technologies">
+
+                        <span>PLC</span>
+
+                        <span>SCADA</span>
+
+                        <span>HMI</span>
+
+                        <span>Automation</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ========================================= -->
+            <!-- PROJECT 5 -->
+            <!-- ========================================= -->
+
+            <div class="project-card coming-soon-card">
+
+                <div class="project-preview project-placeholder">
+
+                    <div class="placeholder-content">
+
+                        <div class="placeholder-icon">
+
+                            🏭
+
+                        </div>
+
+                        <h3>
+
+                            COMING SOON
+
+                        </h3>
+
+                    </div>
+
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">
+
+                        FUTURE PROJECT
+
+                    </span>
+
+                    <h3>
+
+                        Oil & Gas Engineering Project
+
+                    </h3>
+
+                    <p>
+
+                        Future engineering solution for the oil and gas industry
+                        including PLC programming, process control and SCADA
+                        visualization.
+
+                    </p>
+
+                    <div class="project-technologies">
+
+                        <span>Oil & Gas</span>
+
+                        <span>PID</span>
+
+                        <span>Siemens</span>
+
+                        <span>PLC</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ========================================= -->
+            <!-- PROJECT 6 -->
+            <!-- ========================================= -->
+
+            <div class="project-card coming-soon-card">
+
+                <div class="project-preview project-placeholder">
+
+                    <div class="placeholder-content">
+
+                        <div class="placeholder-icon">
+
+                            💻
+
+                        </div>
+
+                        <h3>
+
+                            COMING SOON
+
+                        </h3>
+
+                    </div>
+
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">
+
+                        FUTURE PROJECT
+
+                    </span>
+
+                    <h3>
+
+                        Software Engineering Project
+
+                    </h3>
+
+                    <p>
+
+                        Modern software development project including engineering
+                        tools, industrial applications and automation software.
+
+                    </p>
+
+                    <div class="project-technologies">
+
+                        <span>C#</span>
+
+                        <span>ASP.NET</span>
+
+                        <span>SQL</span>
+
+                        <span>Web</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+            <!-- ========================================= -->
+            <!-- ENGINEERING PORTFOLIO BANNER -->
+            <!-- ========================================= -->
+
+            <div class="projects-banner">
+
+                <div class="projects-banner-content">
+
+                    <span class="projects-banner-tag">
+
+                        ENGINEERING PORTFOLIO
+
+                    </span>
+
+                    <h2>
+
+                        Transforming Ideas into
+                        <span>Industrial Solutions</span>
+
+                    </h2>
+
+                    <p>
+
+                        Every engineering project represents practical experience
+                        in industrial automation, process control, PLC programming,
+                        SCADA development and software engineering.
+
+                        <br /><br />
+
+                        My objective is to develop reliable, safe and efficient
+                        automation solutions for industrial facilities while
+                        continuously improving technical knowledge and engineering
+                        expertise.
+
+                    </p>
+
+                    <div class="projects-banner-buttons">
+
+                        <a asp-page="/Contacts"
+                           class="projects-main-btn">
+
+                            Contact Me
+
+                        </a>
+
+                        <a asp-page="/Certificates"
+                           class="projects-second-btn">
+
+                            View Certificates
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
